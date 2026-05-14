@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# External dependencies / submodules
+alpha-beta-CROWN/
+
+# Local caches and credentials
+.env
+*.safetensors
+*.bin
+data/cache/
+huggingface_cache/
+
+# Editor configs
+.vscode/
+.idea/
+.DS_Store
+
+# Mistyped artifact
+tatus
+CLAUDE.md
